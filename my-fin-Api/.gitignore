@@ -1,0 +1,36 @@
+# Environment
+.env
+.env.local
+.env.development
+.env.production
+.env.test
+
+# PostgreSQL
+/pgdata
+/pgdata17
+
+# Uploads
+/uploads/
+/temp/
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Node
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Build
+dist/
+build/
+.coverage/
