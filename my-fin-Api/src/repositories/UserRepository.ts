@@ -122,7 +122,7 @@ export class UserRepository {
   }
 
   // Criar novo usuário
-  async create(user: User): Promise<number> {
+  async create(user: User): Promise<User> {
     const hashedPassword = await bcrypt.hash(user.senha, 10);
     
     const [result] = await pool.execute<ResultSetHeader>(
@@ -138,7 +138,10 @@ export class UserRepository {
       ]
     );
     
-    return result.insertId;
+    return {
+      id: (result as any).insertId,
+      ...user, 
+    };
   }
   
   // Buscar todos os usuários com filtros

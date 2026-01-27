@@ -41,8 +41,7 @@ export class UserService {
       
       return { 
         success: true, 
-        message: 'Usuário criado com sucesso',
-        data: newUser
+        message: 'Usuário criado com sucesso' 
       };
       
     } catch (error: any) {
@@ -160,8 +159,7 @@ export class UserService {
       
       return { 
         success: true, 
-        message: 'Usuário atualizado com sucesso',
-        data: data
+        message: 'Usuário atualizado com sucesso' 
       };
       
     } catch (error: any) {

@@ -1,4 +1,3 @@
-
 import { Request, Response, NextFunction } from 'express';
 import { JwtUtils } from '../utils/jwt.utils';
 import { TokenPayload } from '../models/Auth';

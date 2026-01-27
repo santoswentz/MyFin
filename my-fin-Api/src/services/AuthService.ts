@@ -47,7 +47,7 @@ export class AuthService {
       }
       
       // Criar usuário
-      const user: User  = await this.userRepository.create({
+      const user: User = await this.userRepository.create({
         nome: data.nome,
         email: data.email,
         senha: data.senha,
@@ -137,7 +137,7 @@ export class AuthService {
         success: true,
         message: 'Login realizado com sucesso',
         data: {
-          user: userWithoutPassword,
+          user: user,
           accessToken: tokens.accessToken,
           refreshToken: tokens.refreshToken
         }
